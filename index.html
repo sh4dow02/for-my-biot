@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>hi netan biot🤪</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="card">
+        <!-- Cute Header -->
+        <h1>Hi, my favorite biot! 🤪✨</h1>
+        
+        <!-- Photo Holder -->
+        <div class="photo-container">
+            <!-- Replace 'us.jpg' with your actual photo filename later -->
+            <img src="cute webtoon pic.png" alt="A cute picture of us" onerror="this.src='https://images.unsplash.com/photo-1518199266791-5375a83190b7?w=500';">
+        </div>
+
+        <!-- Sweet Message -->
+        <p class="message">
+            Hi! wala koy lingaw huhu nag coding2 nalang ko.
+            i just want to remind you that I am incredibly lucky to have you. 
+            🥰 Thank you for always making me laugh, being my partner in crime, 
+            and just being the amazing human you are.
+             I appreciate you more than you know. Hope your day is going great! 🤍
+        </p>
+
+        <!-- Cute Interactive Button -->
+        <button class="love-btn" onclick="showLoveMessage()">Click for a reminder 💌</button>
+        <p id="hidden-message" class="hidden-text"></p>
+    </div>
+
+    <!-- Simple JavaScript for the button interaction -->
+    <script>
+        function showLoveMessage() {
+            const reminders = [
+                "You make me smile effortlessly. ✨",
+                "I'm so incredibly proud of you and everything you do. 🤍",
+                "You are my favorite kaaway hehe. 🧸",
+                "Thank you for being exactly who you are. 🌸",
+                "okay na kapoy nako!!"
+            ];
+            // Pick a random reminder from the list
+            const randomReminder = reminders[Math.floor(Math.random() * reminders.length)];
+            
+            const element = document.getElementById("hidden-message");
+            element.innerText = randomReminder;
+            element.style.display = "block";
+        }
+    </script>
+</body>
+</html>

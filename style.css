@@ -1,0 +1,91 @@
+/* Base Page Styling */
+body {
+    background-color: #f7f4ef; /* Soft, warm beige aesthetic */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+}
+
+/* The Main Cute Card Container */
+.card {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 24px;
+    box-shadow: 0 8px 24px rgba(212, 199, 186, 0.4);
+    max-width: 400px;
+    width: 100%;
+    text-align: center;
+    border: 1px solid #efeae2;
+}
+
+/* Typography */
+h1 {
+    color: #4a3e3d;
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+}
+
+.message {
+    color: #6e6362;
+    font-size: 1rem;
+    line-height: 1.6;
+    margin: 20px 0;
+}
+
+/* Photo Styling */
+.photo-container {
+    width: 100%;
+    height: 250px;
+    border-radius: 16px;
+    overflow: hidden;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.photo-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensures the photo fits beautifully without stretching */
+}
+
+/* Button Styling */
+.love-btn {
+    background-color: #f3dcd4; /* Soft pastel pink/rose */
+    color: #5c4643;
+    border: none;
+    padding: 12px 24px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(243, 220, 212, 0.4);
+}
+
+.love-btn:hover {
+    background-color: #ebd0c7;
+    transform: translateY(-2px);
+}
+
+.love-btn:active {
+    transform: translateY(0);
+}
+
+/* Hidden Text Animation Style */
+.hidden-text {
+    display: none;
+    margin-top: 20px;
+    font-weight: 600;
+    color: #a38580;
+    font-size: 0.95rem;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(5px); }
+    to { opacity: 1; transform: translateY(0); }
+}
